@@ -4,20 +4,41 @@
  */
 @import "tailwindcss";
 
+@font-face {
+  font-family: "Inter";
+  src: url("/fonts/Inter-VariableFont_opsz,wght.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+}
+
 /*
  * Cấu hình hệ thống phông chữ và biến giao diện cho GPA (Gia Phúc Ân) Tools.
  * Hỗ trợ chế độ cỡ chữ lớn (easy-read) cho người trung niên và người cao tuổi.
  */
-@theme {
-  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
-  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+:root {
+  --gpa-font-family: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+@theme inline {
+  --font-sans: var(--gpa-font-family);
+  --font-mono: var(--gpa-font-family);
 }
 
 @layer base {
   html {
-    font-family: var(--font-sans);
+    font-family: var(--gpa-font-family);
+    font-optical-sizing: auto;
     scroll-behavior: smooth;
     font-size: 16px;
+  }
+
+  body {
+    font-family: inherit;
+  }
+
+  :where(button, input, select, textarea, optgroup, ::placeholder) {
+    font-family: inherit;
   }
 
   /* Chế độ chữ lớn dễ đọc dành cho người trung niên / cao tuổi */

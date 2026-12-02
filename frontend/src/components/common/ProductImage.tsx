@@ -115,7 +115,7 @@ function TechnicalSchematicSVG({
             <rect x="42" y="28" width="96" height="66" rx="6" fill="#FFFFFF" />
             <path d="M62 28v-8h56v8" />
             <rect x="54" y="40" width="38" height="20" rx="2" fill="#0A0A0A" />
-            <text x="61" y="54" fill="#EF4444" fontSize="11" fontFamily="monospace" stroke="none">
+            <text x="61" y="54" fill="#EF4444" fontSize="11" stroke="none">
               200A
             </text>
             <circle cx="114" cy="50" r="9" fill={accentColor} stroke="none" />
